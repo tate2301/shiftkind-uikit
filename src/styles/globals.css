@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import './tokens.css';
+
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  background-color: rgb(var(--sk-bg));
+  color: rgb(var(--sk-ink));
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+:focus-visible { outline: 2px solid rgb(var(--sk-teal-600)); outline-offset: 2px; }
+.container-tight { max-width: 1024px; margin-inline: auto; padding-inline: 1rem; }
